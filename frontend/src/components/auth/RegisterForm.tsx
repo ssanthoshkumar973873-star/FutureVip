@@ -85,7 +85,7 @@ export const RegisterForm = () => {
           <input
             {...register('full_name')}
             type="text"
-            placeholder="John Doe"
+            placeholder="Santhosh Selva"
             className={`input-field pl-10 ${errors.full_name ? 'border-danger-500/50' : ''}`}
           />
         </div>
@@ -102,7 +102,7 @@ export const RegisterForm = () => {
           <input
             {...register('email')}
             type="email"
-            placeholder="you@example.com"
+            placeholder="santhoshselva@example.com"
             className={`input-field pl-10 ${errors.email ? 'border-danger-500/50' : ''}`}
           />
         </div>
